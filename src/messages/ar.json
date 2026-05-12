@@ -1,0 +1,93 @@
+{
+  "common": {
+    "dashboard": "لوحة التحكم",
+    "registry": "السجل",
+    "market": "السوق",
+    "compliance": "الامتثال",
+    "settings": "الإعدادات",
+    "searchPlaceholder": "ابحث عن الأصول، الكيانات، أو معرفات المعاملات...",
+    "exportReport": "تصدير التقرير",
+    "registerAsset": "تسجيل أصل",
+    "viewAnalytics": "عرض التحليلات",
+    "resolveNow": "حل المشكلة الآن",
+    "review": "مراجعة",
+    "verify": "تحقق",
+    "asset": "الأصل",
+    "buyer": "المشتري",
+    "seller": "البائع",
+    "holding": "الحيازة",
+    "requestTransfer": "طلب تحويل",
+    "approveTransfer": "قبول التحويل",
+    "reject": "رفض",
+    "requestInformation": "طلب معلومات",
+    "blockAsset": "حظر الأصل",
+    "status": {
+      "pending": "قيد المراجعة",
+      "approved": "مقبول",
+      "rejected": "مرفوض",
+      "blocked": "محظور",
+      "expired": "منتهي",
+      "completed": "مكتمل",
+      "alert": "إنذار"
+    },
+    "priority": {
+      "critical": "حرج",
+      "high": "مرتفع",
+      "medium": "متوسط",
+      "low": "منخفض",
+      "info": "معلومة"
+    }
+  },
+  "dashboard": {
+    "title": "نظرة عامة على المحفظة",
+    "subtitle": "مراقبة لحظية للحيازات المؤسسية المرمّزة.",
+    "totalAssets": "إجمالي الأصول",
+    "activeHoldings": "الحيازات النشطة",
+    "pendingTransfers": "التحويلات قيد المراجعة",
+    "complianceCases": "حالات الامتثال",
+    "tokenizedAssets": "الأصول المرمّزة",
+    "assetAllocation": "توزيع الأصول",
+    "recentActivity": "نشاط التحويلات الأخير",
+    "complianceAlerts": "تنبيهات الامتثال",
+    "registryHealth": "سلامة السجل",
+    "platformIntelligence": "ذكاء المنصة"
+  },
+  "transfers": {
+    "hubTitle": "مركز تحويلات السجل",
+    "hubSubtitle": "إدارة والتحقق من تحويلات الأصول المؤسسية.",
+    "searchTransfers": "البحث في التحويلات...",
+    "allStatuses": "جميع الحالات",
+    "allPriorities": "جميع الأولويات",
+    "caseDetail": "حالة التحويل",
+    "assetUnderReview": "الأصل قيد المراجعة",
+    "transferValue": "قيمة التحويل",
+    "settlementMethod": "طريقة التسوية",
+    "complianceChecklist": "قائمة التحقق للامتثال",
+    "documents": "المستندات",
+    "auditTrail": "سجل التدقيق",
+    "decisionPanel": "لوحة اتخاذ القرار"
+  },
+  "holdings": {
+    "registryId": "معرف السجل",
+    "ownershipUnits": "وحدات الملكية",
+    "registryStatus": "حالة السجل",
+    "complianceStatus": "حالة الامتثال",
+    "transferEligibility": "أهلية التحويل",
+    "navPerformance": "أداء صافي قيمة الأصول",
+    "assetDescription": "وصف الأصل",
+    "recentActivity": "نشاط السجل الأخير",
+    "complianceAudit": "تدقيق الامتثال",
+    "governanceRights": "حقوق الحوكمة"
+  },
+  "market": {
+    "modeIndicator": "وضع السوق",
+    "registryMode": "وضع السجل",
+    "availableAssets": "الأصول المرمّزة المتاحة",
+    "recentActivity": "نشاط السوق الأخير",
+    "tradeModule": "وحدة التداول",
+    "buy": "شراء",
+    "sell": "بيع",
+    "portfolioSummary": "ملخص المحفظة المرمّزة",
+    "settlementStatus": "حالة التسوية"
+  }
+}

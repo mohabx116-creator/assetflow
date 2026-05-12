@@ -1,0 +1,93 @@
+{
+  "common": {
+    "dashboard": "Dashboard",
+    "registry": "Registry",
+    "market": "Market",
+    "compliance": "Compliance",
+    "settings": "Settings",
+    "searchPlaceholder": "Search assets, entities, or TXIDs...",
+    "exportReport": "Export Report",
+    "registerAsset": "Register Asset",
+    "viewAnalytics": "View Analytics",
+    "resolveNow": "Resolve Now",
+    "review": "Review",
+    "verify": "Verify",
+    "asset": "Asset",
+    "buyer": "Buyer",
+    "seller": "Seller",
+    "holding": "Holding",
+    "requestTransfer": "Request Transfer",
+    "approveTransfer": "Approve Transfer",
+    "reject": "Reject",
+    "requestInformation": "Request Information",
+    "blockAsset": "Block Asset",
+    "status": {
+      "pending": "Pending Review",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "blocked": "Blocked",
+      "expired": "Expired",
+      "completed": "Completed",
+      "alert": "Alert"
+    },
+    "priority": {
+      "critical": "CRITICAL",
+      "high": "HIGH",
+      "medium": "MEDIUM",
+      "low": "LOW",
+      "info": "INFO"
+    }
+  },
+  "dashboard": {
+    "title": "Portfolio Overview",
+    "subtitle": "Real-time surveillance of institutional tokenized holdings.",
+    "totalAssets": "Total Assets",
+    "activeHoldings": "Active Holdings",
+    "pendingTransfers": "Pending Transfers",
+    "complianceCases": "Compliance Cases",
+    "tokenizedAssets": "Tokenized Assets",
+    "assetAllocation": "Asset Allocation",
+    "recentActivity": "Recent Transfer Activity",
+    "complianceAlerts": "Compliance Alerts",
+    "registryHealth": "Registry Health",
+    "platformIntelligence": "Platform Intelligence"
+  },
+  "transfers": {
+    "hubTitle": "Registry Transfer Hub",
+    "hubSubtitle": "Manage and verify institutional asset transfers.",
+    "searchTransfers": "Search transfers...",
+    "allStatuses": "All Statuses",
+    "allPriorities": "All Priorities",
+    "caseDetail": "Transfer Case",
+    "assetUnderReview": "Asset Under Review",
+    "transferValue": "Transfer Value",
+    "settlementMethod": "Settlement Method",
+    "complianceChecklist": "Compliance Checklist",
+    "documents": "Documents",
+    "auditTrail": "Audit Trail",
+    "decisionPanel": "Case Decision Panel"
+  },
+  "holdings": {
+    "registryId": "Registry ID",
+    "ownershipUnits": "Ownership Units",
+    "registryStatus": "Registry Status",
+    "complianceStatus": "Compliance Status",
+    "transferEligibility": "Transfer Eligibility",
+    "navPerformance": "NAV Performance",
+    "assetDescription": "Asset Description",
+    "recentActivity": "Recent Registry Activity",
+    "complianceAudit": "Compliance Audit",
+    "governanceRights": "Governance Rights"
+  },
+  "market": {
+    "modeIndicator": "Market Mode",
+    "registryMode": "Registry Mode",
+    "availableAssets": "Available Tokenized Assets",
+    "recentActivity": "Recent Market Activity",
+    "tradeModule": "Trade Module",
+    "buy": "Buy",
+    "sell": "Sell",
+    "portfolioSummary": "Tokenized Portfolio Summary",
+    "settlementStatus": "Settlement Status"
+  }
+}
